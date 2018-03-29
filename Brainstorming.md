@@ -7,6 +7,11 @@ Idea: Persona-Generator for developer profiles
 - https://randomuser.me/
 - https://www.fakenamegenerator.com/gen-male-gr-gr.php (Auswahl für Geschlecht, Land und Name-Land)
 
+## Data Sources
+
+- For Countries and Cities: http://www.geonames.org/ (Maybe only for cities with more than 1000 residents: http://download.geonames.org/export/dump/readme.txt) 
+
+
 ## Components
 
 ### UI
