@@ -1,5 +1,12 @@
 Idea: Persona-Generator for developer profiles
 
+## Similar projects
+
+- http://personapp.io/
+- https://userforge.com/
+- https://randomuser.me/
+- https://www.fakenamegenerator.com/gen-male-gr-gr.php (Auswahl für Geschlecht, Land und Name-Land)
+
 ## Components
 
 ### UI
