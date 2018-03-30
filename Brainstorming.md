@@ -9,6 +9,7 @@ Idea: Persona-Generator for developer profiles
 
 ## Data Sources
 
+- Quotes: https://twitter.com/codewisdom
 - For Countries and Cities: http://www.geonames.org/ (Maybe only for cities with more than 1000 residents: http://download.geonames.org/export/dump/readme.txt) 
 
 
